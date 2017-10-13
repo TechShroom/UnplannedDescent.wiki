@@ -36,3 +36,16 @@ Pros:
 Cons:
 - need to write it ourselves
 - self-maintained too
+
+#### Index File Format
+```
+<Number of Entries: int32>
+[Entries: repeated Entry
+    Entry: [
+        <resource ID: string>
+        <resource type: byte>
+        <file index: byte>
+        <file offset: int64>
+    ]
+]
+```
