@@ -46,6 +46,7 @@ Cons:
         <resource type: byte>
         <file index: byte>
         <file offset: int64>
+        <file size: int32>
     ]
 ]
 ```
